@@ -1,0 +1,29 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f6f8;
+}
+
+/* ===== NAVBAR FLUTUANTE ===== */
+.navbar-floating {
+    margin: 20px;
+    border-radius: 18px;
+    background: #fdfdfd;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.logo-navbar {
+    height: 40px !important; 
+    width: auto !important; 
+    max-width: 100%; 
+}
+
+@media (max-width: 992px) {
+    .logo-navbar {
+        height: 30px;
+    }
+}
